@@ -1,5 +1,5 @@
 # 💫 About Me:
-Mabuhay, I'm Elize!<br>⋆.˚✮ Passionate dev | Artist | Iska 🌻✮˚.⋆  <br> <br>🎨 I enjoy making projects that are not only functional but also fun ✧  <br>🫧 Learning frontend dev & UI/UX — where code meets design  <br>☕ fueled by coffee, curiosity, and community<br>
+Mabuhay, I'm Elize!<br>⋆.˚✮ Passionate dev | Artist | Iska 🌻✮˚.⋆  <br> <br>🎨 I enjoy making projects that are not only functional but also fun ✧  <br>🫧 Learning fullstack dev & UI/UX — where code meets design  <br>☕ fueled by coffee, curiosity, and community<br>
 
 
 ## 🌐 Socials:
